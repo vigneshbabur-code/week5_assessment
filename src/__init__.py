@@ -1,0 +1,1 @@
+"""Week 5 Gemini API Assessment package."""
